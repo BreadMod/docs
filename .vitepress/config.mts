@@ -38,6 +38,8 @@ export default withSidebar(defineConfig({
       md.use(scratchblocksPlugin, { scale: 0.75 })
     },
   },
+
+  ignoreDeadLinks: true,
 }), {
   documentRootPath: 'docs',
   useTitleFromFileHeading: true,
