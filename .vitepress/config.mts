@@ -41,5 +41,8 @@ export default withSidebar(defineConfig({
 }), {
   documentRootPath: 'docs',
   useTitleFromFileHeading: true,
-  hyphenToSpace: true
+  hyphenToSpace: true,
+  underscoreToSpace: true,
+  includeFolderIndexFile: true,
+  capitalizeEachWords: true,
 });
