@@ -1,8 +1,10 @@
 import { defineConfig } from 'vitepress'
+import { withSidebar } from 'vitepress-sidebar'
 import browserslistToEsbuild from 'browserslist-to-esbuild';
+import { scratchblocksPlugin } from './plugins/scratchblocks';
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default withSidebar(defineConfig({
   srcDir: "docs",
   
   title: "BreadMod Documentation",
@@ -14,18 +16,9 @@ export default defineConfig({
       { text: 'Examples', link: '/markdown-examples' }
     ],
 
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
-
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
+      { icon: 'github', link: 'https://github.com/BreadMod' },
+      { icon: 'lucide:globe', link: 'https://breadmod.devstuf.dev' }
     ]
   },
 
@@ -37,6 +30,16 @@ export default defineConfig({
   lastUpdated: true,
   
   sitemap: {
-    hostname: 'https://example.com'
-  }
-})
+    hostname: 'https://docs.breadmod.devstuf.dev'
+  },
+
+  markdown: {
+    config: (md) => {
+      md.use(scratchblocksPlugin, { scale: 0.75 })
+    },
+  },
+}), {
+  documentRootPath: 'docs',
+  useTitleFromFileHeading: true,
+  hyphenToSpace: true
+});

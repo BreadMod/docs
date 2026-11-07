@@ -5,21 +5,24 @@ layout: home
 hero:
   name: "BreadMod Documentation"
   text: "The official documentation for BreadMod."
-  tagline: My great project tagline
+  tagline: Baking a better Scratch.
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: Getting Started
+      link: /getting-started
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Block Reference
+      link: /block-reference
+    - theme: alt
+      text: Editor
+      link: https://breadmod.devstuf.dev/editor
 
 features:
-  - title: Feature A
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature B
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - title: Feature C
-    details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - title: More Blocks
+    details: Who doesn't like more blocks? BreadMod adds extra blocks to avoid the limitations of Scratch.
+  - title: Blazing Fast
+    details: BreadMod is built on Turbowarp for a faster, smoother experience.
+  - title: Highly Extensible
+    details: Expand BreadMod with custom extensions, the possibilities are infinite!
 ---
 
