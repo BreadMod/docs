@@ -40,6 +40,7 @@ export default withSidebar(defineConfig({
   },
 
   ignoreDeadLinks: true,
+  cleanUrls: true,
 }), {
   documentRootPath: 'docs',
   useTitleFromFileHeading: true,
